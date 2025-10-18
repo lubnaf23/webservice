@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "tempConvWebService\\A1q1and2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "A1q3UI\\A1q3UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

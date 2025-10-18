@@ -1,0 +1,11 @@
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.csproj.AssemblyReference.cache
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.Properties.Resources.resources
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.csproj.GenerateResource.cache
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.csproj.CoreCompileInputs.cache
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\bin\Debug\A1q4.exe.config
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\bin\Debug\A1q4.exe
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\bin\Debug\A1q4.pdb
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.exe
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.pdb
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.exe.config
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\A1q4\obj\Debug\A1q4.Form1.resources

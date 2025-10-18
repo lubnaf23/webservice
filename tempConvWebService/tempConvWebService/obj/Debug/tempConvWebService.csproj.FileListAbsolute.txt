@@ -1,0 +1,7 @@
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\bin\tempConvWebService.dll.config
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\bin\tempConvWebService.dll
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\bin\tempConvWebService.pdb
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\obj\Debug\tempConvWebService.csproj.AssemblyReference.cache
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\obj\Debug\tempConvWebService.csproj.CoreCompileInputs.cache
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\obj\Debug\tempConvWebService.dll
+C:\Users\lubna\OneDrive\Desktop\cse445A1\tempConvWebService\tempConvWebService\obj\Debug\tempConvWebService.pdb
